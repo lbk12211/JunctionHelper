@@ -1,0 +1,55 @@
+{
+  "DefaultFallbackDrive": "D",
+  "ScanMaxDepth": 4,
+  "AutoDeleteBackupAfterVerify": true,
+  "MappingRules": [
+    {
+      "Name": "Program Files → D盘",
+      "SourcePrefix": "C:\\Program Files",
+      "TargetPrefix": "D:\\Program Files",
+      "Enabled": true
+    },
+    {
+      "Name": "Program Files (x86) → D盘",
+      "SourcePrefix": "C:\\Program Files (x86)",
+      "TargetPrefix": "D:\\Program Files (x86)",
+      "Enabled": true
+    },
+    {
+      "Name": "ProgramData → D盘",
+      "SourcePrefix": "C:\\ProgramData",
+      "TargetPrefix": "D:\\ProgramData",
+      "Enabled": true
+    },
+    {
+      "Name": "AppData\\Local → E:\\Local",
+      "SourcePrefix": "%USERPROFILE%\\AppData\\Local",
+      "TargetPrefix": "E:\\Local",
+      "Enabled": true
+    },
+    {
+      "Name": "AppData\\LocalLow → E:\\LocalLow",
+      "SourcePrefix": "%USERPROFILE%\\AppData\\LocalLow",
+      "TargetPrefix": "E:\\LocalLow",
+      "Enabled": true
+    },
+    {
+      "Name": "AppData\\Roaming → E:\\Roaming",
+      "SourcePrefix": "%USERPROFILE%\\AppData\\Roaming",
+      "TargetPrefix": "E:\\Roaming",
+      "Enabled": true
+    },
+    {
+      "Name": "用户目录缓存/点目录 → E:\\Local",
+      "SourcePrefix": "%USERPROFILE%",
+      "TargetPrefix": "E:\\Local",
+      "Enabled": true
+    }
+  ],
+  "ScanRoots": [
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData",
+    "%USERPROFILE%"
+  ]
+}
