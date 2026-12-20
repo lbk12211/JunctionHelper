@@ -1,6 +1,6 @@
 # 目录联接助手 (Junction Helper)
 
-专为 Windows 10 打造的轻量级原生 NTFS 目录联接工具（基于系统内置 .NET Framework 4.8 WPF 编译，零外部依赖，单文件约 93 KB）。
+专为 Windows 10 打造的轻量级原生 NTFS 目录联接工具（基于系统内置 .NET Framework 4.8 WPF 编译，零外部依赖）。
 
 ## 核心功能
 
